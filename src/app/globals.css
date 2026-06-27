@@ -1,0 +1,184 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/*
+  ============================================================
+  SPECKDEC CONSTRUCTIONS CO. LTD, DESIGN SYSTEM
+  ------------------------------------------------------------
+  Palette : charcoal canvas, concrete grays, steel-blue accent,
+            construction-orange highlight.
+  Type    : Sora (display) / Inter (body) / mono for technical.
+  ============================================================
+*/
+
+@theme {
+  /*, Brand surfaces, */
+  --color-void: #06080a;
+  --color-charcoal: #0b0e11;
+  --color-charcoal-2: #11161b;
+  --color-charcoal-3: #181f26;
+  --color-graphite: #232c35;
+
+  /*, Concrete neutrals, */
+  --color-concrete: #c7ccd3;
+  --color-concrete-2: #9aa3ad;
+  --color-concrete-3: #6b7480;
+
+  /*, Steel blue accent, */
+  --color-steel: #4f86b8;
+  --color-steel-2: #6fa3d0;
+  --color-steel-deep: #1f3c58;
+
+  /*, Construction orange highlight, */
+  --color-ember: #ff6b1f;
+  --color-ember-2: #ff8a4c;
+  --color-ember-deep: #c9410c;
+
+  --color-paper: #f4f6f8;
+
+  /*, Semantic, */
+  --color-background: var(--color-charcoal);
+  --color-foreground: var(--color-paper);
+
+  /*, Type families, */
+  --font-display: var(--font-sora), "Sora", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, "SFMono-Regular", monospace;
+
+  /*, Fluid display scale, */
+  --text-mega: clamp(3.2rem, 11vw, 12rem);
+  --text-hero: clamp(2.6rem, 7vw, 6rem);
+
+  /*, Easing / motion, */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-quint: cubic-bezier(0.83, 0, 0.17, 1);
+
+  /*, Radii, */
+  --radius-xl2: 1.75rem;
+
+  /*, Containers, */
+  --breakpoint-3xl: 110rem;
+}
+
+@layer base {
+  * {
+    border-color: color-mix(in srgb, var(--color-concrete) 12%, transparent);
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: auto; /* Lenis handles smoothing */
+  }
+
+  body {
+    background-color: var(--color-charcoal);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    font-feature-settings: "ss01", "cv01";
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 0.98;
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background: var(--color-ember);
+    color: #0b0e11;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: var(--color-charcoal); }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-graphite);
+    border-radius: 999px;
+    border: 2px solid var(--color-charcoal);
+  }
+  ::-webkit-scrollbar-thumb:hover { background: var(--color-steel-deep); }
+}
+
+@layer components {
+  .container-px {
+    padding-inline: clamp(1.25rem, 5vw, 6rem);
+  }
+
+  .eyebrow {
+    font-family: var(--font-mono);
+    text-transform: uppercase;
+    letter-spacing: 0.28em;
+    font-size: 0.72rem;
+    color: var(--color-steel-2);
+  }
+
+  .text-balance { text-wrap: balance; }
+
+  /* Glass morphism surface */
+  .glass {
+    background: color-mix(in srgb, var(--color-charcoal-2) 60%, transparent);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border: 1px solid color-mix(in srgb, var(--color-concrete) 12%, transparent);
+  }
+
+  .glass-strong {
+    background: color-mix(in srgb, var(--color-charcoal) 78%, transparent);
+    backdrop-filter: blur(26px) saturate(160%);
+    -webkit-backdrop-filter: blur(26px) saturate(160%);
+    border: 1px solid color-mix(in srgb, var(--color-concrete) 14%, transparent);
+  }
+
+  .grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.04;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  .text-gradient-steel {
+    background: linear-gradient(120deg, var(--color-paper) 0%, var(--color-steel-2) 60%, var(--color-steel) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .text-gradient-ember {
+    background: linear-gradient(120deg, var(--color-ember-2), var(--color-ember));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  /* Engineering blueprint grid */
+  .blueprint-grid {
+    background-image:
+      linear-gradient(color-mix(in srgb, var(--color-steel) 7%, transparent) 1px, transparent 1px),
+      linear-gradient(90deg, color-mix(in srgb, var(--color-steel) 7%, transparent) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+
+  .hairline {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--color-concrete) 28%, transparent), transparent);
+  }
+}
+
+/* SplitText helpers */
+.split-line { overflow: hidden; display: block; }
+
+/* Reveal default (pre-animation state, removed once GSAP/JS runs) */
+.will-reveal { will-change: transform, opacity; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
