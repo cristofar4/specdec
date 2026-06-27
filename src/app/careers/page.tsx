@@ -5,7 +5,7 @@ import { Section, SectionHeading, Eyebrow } from "@/components/ui/Section";
 import Reveal, { Stagger, StaggerItem } from "@/components/fx/Reveal";
 import Media from "@/components/fx/Media";
 import Button from "@/components/ui/Button";
-import { JOBS, CAREER_BENEFITS, COMPANY, IMG } from "@/lib/data";
+import { JOBS, CAREER_BENEFITS, COMPANY, IMG, HERO_VIDEOS } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Careers",
@@ -21,6 +21,7 @@ export default function CareersPage() {
         title="Build your future on landmark projects."
         intro="Join a team where engineering excellence, safety and growth go hand in hand. We invest in our people because they build everything we are known for."
         image={IMG.worker}
+        video={HERO_VIDEOS.team}
       />
 
       {/* Benefits */}

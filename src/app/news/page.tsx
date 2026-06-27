@@ -4,7 +4,7 @@ import PageHeader from "@/components/sections/PageHeader";
 import { Section } from "@/components/ui/Section";
 import Reveal, { Stagger, StaggerItem } from "@/components/fx/Reveal";
 import Media from "@/components/fx/Media";
-import { NEWS, IMG } from "@/lib/data";
+import { NEWS, IMG, HERO_VIDEOS } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "News & Insights",
@@ -24,6 +24,7 @@ export default function NewsPage() {
         title="What we are building and learning."
         intro="Milestones, announcements and perspectives from across the Speckdec portfolio."
         image={IMG.highrise}
+        video={HERO_VIDEOS.city}
       />
 
       <Section>

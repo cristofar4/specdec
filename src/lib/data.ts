@@ -79,6 +79,19 @@ export const IMG = {
 export const HERO_VIDEO =
   "https://videos.pexels.com/video-files/3214448/3214448-uhd_2560_1440_25fps.mp4";
 
+/* Per-section hero footage. Each <PageHeader/> plays one of these as a muted,
+   looping background and falls back to its poster image if the source is
+   unreachable, so every navbar section gets a cinematic video hero. */
+export const HERO_VIDEOS = {
+  default: HERO_VIDEO,
+  city: "https://videos.pexels.com/video-files/3129671/3129671-uhd_2560_1440_30fps.mp4",
+  crane: "https://videos.pexels.com/video-files/2169880/2169880-uhd_2560_1440_30fps.mp4",
+  site: "https://videos.pexels.com/video-files/4488669/4488669-uhd_2560_1440_25fps.mp4",
+  road: "https://videos.pexels.com/video-files/2034115/2034115-uhd_2560_1440_30fps.mp4",
+  team: "https://videos.pexels.com/video-files/3196586/3196586-uhd_2560_1440_25fps.mp4",
+  drone: "https://videos.pexels.com/video-files/2099568/2099568-uhd_2560_1440_30fps.mp4",
+};
+
 /* ----------------------- STATISTICS ----------------------- */
 export const STATS = [
   { label: "Years of Experience", value: 21, suffix: "+", hint: "Since 2004" },

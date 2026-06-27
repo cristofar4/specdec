@@ -5,7 +5,7 @@ import { Section, SectionHeading, Eyebrow } from "@/components/ui/Section";
 import Reveal, { Stagger, StaggerItem } from "@/components/fx/Reveal";
 import Counter from "@/components/fx/Counter";
 import Media from "@/components/fx/Media";
-import { SAFETY_STATS, CERTIFICATIONS, SAFETY_PILLARS, IMG } from "@/lib/data";
+import { SAFETY_STATS, CERTIFICATIONS, SAFETY_PILLARS, IMG, HERO_VIDEOS } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Safety",
@@ -21,6 +21,7 @@ export default function SafetyPage() {
         title="Everyone home safe, every single day."
         intro="Safety is not a department at Speckdec, it is engineered into how we plan, build and lead. Our zero harm culture protects our people, partners and communities."
         image={IMG.worker}
+        video={HERO_VIDEOS.team}
       />
 
       {/* Animated safety stats */}

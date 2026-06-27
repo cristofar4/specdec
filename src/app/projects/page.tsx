@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import PageHeader from "@/components/sections/PageHeader";
 import { Section } from "@/components/ui/Section";
 import ProjectsExplorer from "@/components/sections/ProjectsExplorer";
-import { IMG } from "@/lib/data";
+import { IMG, HERO_VIDEOS } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Projects",
@@ -18,6 +18,7 @@ export default function ProjectsPage() {
         title="A portfolio engineered to endure."
         intro="From record breaking office towers to nation shaping bridges, every Speckdec project is a study in precision, safety and reliability."
         image={IMG.glassTower}
+        video={HERO_VIDEOS.city}
       />
       <Section>
         <ProjectsExplorer />

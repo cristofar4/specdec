@@ -5,7 +5,7 @@ import Reveal, { Stagger, StaggerItem } from "@/components/fx/Reveal";
 import ServiceCard from "@/components/ui/ServiceCard";
 import Media from "@/components/fx/Media";
 import Button from "@/components/ui/Button";
-import { SERVICES, PROCESS, IMG } from "@/lib/data";
+import { SERVICES, PROCESS, IMG, HERO_VIDEOS } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Services",
@@ -21,6 +21,7 @@ export default function ServicesPage() {
         title="Twelve disciplines, delivered to one uncompromising standard."
         intro="Whether you need a single specialist service or fully integrated design and build delivery, Speckdec brings the same engineering rigour and safety culture to every package."
         image={IMG.steel}
+        video={HERO_VIDEOS.crane}
       />
 
       <Section>

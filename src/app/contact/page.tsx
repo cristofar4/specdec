@@ -4,7 +4,7 @@ import PageHeader from "@/components/sections/PageHeader";
 import { Section } from "@/components/ui/Section";
 import Reveal from "@/components/fx/Reveal";
 import ContactForm from "@/components/sections/ContactForm";
-import { COMPANY, IMG } from "@/lib/data";
+import { COMPANY, IMG, HERO_VIDEOS } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -22,6 +22,7 @@ export default function ContactPage() {
         title="Let's engineer your next landmark."
         intro="Tell us about your project and our team will respond within one business day. For careers, partnerships or media, the right person is one message away."
         image={IMG.glassTower}
+        video={HERO_VIDEOS.city}
       />
 
       <Section>

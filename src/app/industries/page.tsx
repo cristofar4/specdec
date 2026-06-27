@@ -5,7 +5,7 @@ import Reveal from "@/components/fx/Reveal";
 import Parallax from "@/components/fx/Parallax";
 import Media from "@/components/fx/Media";
 import Button from "@/components/ui/Button";
-import { INDUSTRIES, IMG } from "@/lib/data";
+import { INDUSTRIES, IMG, HERO_VIDEOS } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Industries",
@@ -21,6 +21,7 @@ export default function IndustriesPage() {
         title="The industries we shape across Nigeria."
         intro="Nine sectors, one partner. Speckdec brings sector-specific expertise and the same engineering discipline to every market we serve."
         image={IMG.facade}
+        video={HERO_VIDEOS.drone}
       />
 
       {/* Quick grid */}

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import PageHeader from "@/components/sections/PageHeader";
 import { Section } from "@/components/ui/Section";
 import MasonryGallery from "@/components/sections/MasonryGallery";
-import { IMG } from "@/lib/data";
+import { IMG, HERO_VIDEOS } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Gallery",
@@ -17,6 +17,7 @@ export default function GalleryPage() {
         title="From foundations to finishing touches."
         intro="A visual record of our craft, drone photography, site progress and the engineering detail behind every Speckdec build."
         image={IMG.crane}
+        video={HERO_VIDEOS.drone}
       />
       <Section>
         <MasonryGallery />

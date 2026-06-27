@@ -5,7 +5,7 @@ import Reveal, { Stagger, StaggerItem } from "@/components/fx/Reveal";
 import Parallax from "@/components/fx/Parallax";
 import Media from "@/components/fx/Media";
 import Counter from "@/components/fx/Counter";
-import { COMPANY, VALUES, TIMELINE, LEADERSHIP, STATS, IMG } from "@/lib/data";
+import { COMPANY, VALUES, TIMELINE, LEADERSHIP, STATS, IMG, HERO_VIDEOS } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "About",
@@ -21,6 +21,7 @@ export default function AboutPage() {
         title="Engineering trust into every structure we build."
         intro={`Founded in ${COMPANY.founded} in Yenagoa, Speckdec has grown into one of Nigeria's most respected construction, engineering and infrastructure companies, built on precision, safety and integrity.`}
         image={IMG.site}
+        video={HERO_VIDEOS.site}
       />
 
       {/* Mission / Vision */}

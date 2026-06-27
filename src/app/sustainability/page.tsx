@@ -4,7 +4,7 @@ import PageHeader from "@/components/sections/PageHeader";
 import { Section, SectionHeading } from "@/components/ui/Section";
 import Reveal, { Stagger, StaggerItem } from "@/components/fx/Reveal";
 import Media from "@/components/fx/Media";
-import { SUSTAINABILITY, IMG } from "@/lib/data";
+import { SUSTAINABILITY, IMG, HERO_VIDEOS } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Sustainability",
@@ -20,6 +20,7 @@ export default function SustainabilityPage() {
         title="Building today with tomorrow in mind."
         intro="We believe great construction respects the communities and environment it serves. Sustainability is engineered into our materials, energy and waste from day one."
         image={IMG.tower}
+        video={HERO_VIDEOS.drone}
       />
 
       <Section>
